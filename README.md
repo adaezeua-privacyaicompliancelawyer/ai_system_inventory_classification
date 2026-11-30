@@ -30,7 +30,7 @@ That's the kind of reasoning this inventory is built on: not just slotting syste
 
 ## Limitations
 
-This project is built from regulatory text and certification training, not from sitting inside a compliance team. The classifications and mappings reflect my reading of the law, not operational experience implementing them. Other limitations:
+This project is built from regulatory text & on a fictional company. 
 
 - A real fintech might have 30-50 AI systems, including shadow AI that nobody cataloged. This inventory covers 10.
 - The NIST AI RMF mapping describes what controls should exist, not evidence that they've been tested.
