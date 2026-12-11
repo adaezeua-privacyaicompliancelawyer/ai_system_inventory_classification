@@ -10,7 +10,7 @@ ZenithPay is fictional. The company profile is inspired by publicly known charac
 
 ## What's In The Inventory
 
-The spreadsheet contains five sheets:
+[Download the inventory spreadsheet](./ZenithPay%20AI%20System%20Inventory%20%26%20Risk%20Classification_NOV2026.xlsx). It contains five sheets:
 
 - **Methodology & README**: Project scope, classification methodology, and frameworks referenced
 - **AI System Inventory**: 10 AI systems with risk tier, department, AI type, data types, data subjects, deployment status, and regulatory classifications
@@ -24,7 +24,7 @@ ZenithPay is a Nigerian company, so the Nigeria Data Protection Act 2023 applies
 
 ## A Note on Classification Judgment
 
-Not every classification in this inventory is straightforward. The Employee Attrition Predictor (ZP-AI-010) is one example. It's classified as High Risk under Annex III, Para 4(a) of the EU AI Act, which covers AI systems intended to be used in employment decisions. Someone might argue it should be Limited Risk because it's still in development and not influencing any decisions yet. But the EU AI Act classifies systems based on their intended purpose, not their current deployment status. This system was built to predict which employees are likely to leave, and any reasonable manager would use that to make retention or termination decisions. The compliance obligations attach from the design stage.
+Not every classification in this inventory is straightforward. The Employee Attrition Predictor (ZP-AI-010) is one example. It's classified as High Risk under Annex III, Para 4(b) of the EU AI Act, which covers AI systems intended to be used to make decisions on promotion, termination and other terms of work-related relationships, or to monitor and evaluate workers' performance and behaviour. Someone might argue it should be Limited Risk because it's still in development and not influencing any decisions yet. But the EU AI Act classifies systems based on their intended purpose, not their current deployment status. This system was built to predict which employees are likely to leave, and any reasonable manager would use that to make retention or termination decisions. The compliance obligations attach from the design stage.
 
 That's the kind of reasoning this inventory is built on: not just slotting systems into categories, but thinking about where the lines are and why.
 
@@ -44,8 +44,8 @@ This project is built from regulatory text & on a fictional company.
 - NIST AI Risk Management Framework (AI RMF 1.0, January 2023)
 - ISO/IEC 42001:2023 (AI Management System)
 
-## Author
+## Let's talk
 
-**Adaeze Ann Udebuana, BL, CIPP/E, AIGP**
+Disagree with a classification, or reading the Annex III lines differently? I'd enjoy walking you through the reasoning on a call. Reach out on [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a).
 
-[LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a)
+Adaeze Ann Udebuana, BL, CIPP/E, AIGP
